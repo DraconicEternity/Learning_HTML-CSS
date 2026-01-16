@@ -1,0 +1,64 @@
+/*Build-in*/
+body{
+    background-image: linear-gradient(to right, #344f70, #4e5ca5);
+}
+/*Build-in Devined*/
+a.link{
+    color: white;
+    font-family: Impact;
+    text-decoration: none;
+    padding: 5px;
+}
+a.link:hover{
+    color: #c8c8c8;
+}
+ul.games-list{
+    display: inline-block;
+    text-align: left;
+}
+/*defined divs*/
+.header {
+    background-image: linear-gradient(to right, #5380ba, #4f64b6);
+    font-family: sans-serif;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px;
+    box-shadow: 2px 2px 5px 2px #263950 inset;
+}
+.main{
+    background-image: linear-gradient(to right, #5380ba, #4f64b6);
+    font-family: sans-serif;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px;
+    box-shadow: 2px 2px 5px 2px #263950 inset;
+}
+.main img{
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px 5px #263950;
+    margin: 5px;
+}
+.main img:hover{
+    box-shadow: 3px 3px 10px 5px #263950;
+}
+.main img.no-filter{
+    border-radius: 0px;
+    box-shadow: 0px 0px 0px 0px #5380ba;
+}
+.divider{
+    background-color: #263950;
+    padding: 2px;
+    margin: 2px;
+    border-radius: 10px;
+}
+.links{
+    text-align: left;
+    padding: 15px;
+}
+.empty{
+
+}

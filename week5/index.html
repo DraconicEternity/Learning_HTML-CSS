@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Form A</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="Css/form.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Dit is een forum voor een DrakenVerhuur bedrijf</h1>
+        <div class="divider"></div>
+        <div class="links">
+            <a class="link" href="../index.html">Home</a>
+            <a class="link" href="../week4/index.html">week 4 huiswerk</a>
+            <a class="link" href="week5b.html">week 5b huiswerk</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="form_draak">
+            <div class="form">
+                <form id="draaken" action="/submit" method="POST">
+                    <h1>
+                        <label for="name">Huur een draak</label> <br><br>
+                    </h1>
+
+                    <p>
+                        <label class="form-label" for="name">Kleur van de Draak: </label> <br>
+                        <input class="form-control" type="color">
+                    </p>
+                    <p>
+                        <label class="form-label" for="name">Groote van draak: </label> <br>
+                        <input class="form-control" type="number" maxlength="100" value="2" > <label>Meter lang</label>
+                    </p>
+                    <p>
+                        <label class="form-label" for="name">Tot waneer huur je de draak: </label> <br>
+                        <input class="form-control" type="date">
+                    </p>
+                    <p>
+                        <label class="form-label" for="name">Voer uw email in:  </label> <br>
+                        <input class="form-control" type="email" value="example@email.com">
+                    </p>
+                    <p>
+                        <label class="form-label" for="name">Voer uw naam in:  </label> <br>
+                        <input class="form-control" type="text" value="Voornaam,Achternaam">
+                    </p>
+                    <p>
+                        <label class="form-label" for="name">Voer uw gebootendatum in:  </label> <br>
+                        <input class="form-control" type="date">
+                    </p>
+                    <p>
+                        <label class="form-label" for="name">Voer uw plaats in:  </label> <br>
+                        <input class="form-control" type="text" value="poscode,huisnummer,straat">
+                    </p>
+                    <p>
+                        <input class="form-control-submit" type="submit">
+                    </p>
+                    <h3>
+                        <br>
+                        <label class="form-label" for="name">contact ons via jou dichtstbijzijnde cristallen bol </label> <br>
+                    </h3>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

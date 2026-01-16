@@ -1,0 +1,61 @@
+#draaken{
+    color: #000000;
+    font-family: Lucida Calligraphy;
+    font-size: 19px;
+
+}
+
+#ruimteschip{
+    color: black;
+    font-family: Impact;
+}
+
+.form-control{
+    border-radius: 5px;
+    font-family: Arial;
+    background-color: #ffffff;
+    border: 0px solid grey;
+    box-shadow: 2px 2px 5px 2px grey inset;
+    padding: 5px;
+    text-align: center;
+}
+
+.form-control-submit{
+    border-radius: 5px;
+    font-family: Arial;
+    background-color: #5c75ec;
+    border: 0px solid grey;
+    box-shadow: 2px 2px 5px 2px #000000;
+    padding: 5px;
+    text-align: center;
+}
+
+.form-label{
+    padding: 10px;
+}
+
+.form{
+    background-color: rgba(255, 255, 255, 0.38);
+    padding: 10px;
+    margin: 0 auto;
+    width: 50%;
+    border-radius: 5px;
+}
+.form_draak{
+    padding: 100px;
+    background-image: url(../img/draak.jpg);
+    box-shadow: 2px 2px 5px 2px #000000 inset;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.form_schip{
+    padding: 100px;
+    background-image: url(../img/schip.jpg);
+    box-shadow: 2px 2px 5px 2px #000000 inset;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
